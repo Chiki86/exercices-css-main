@@ -1,31 +1,31 @@
 /*Pour le style du fichier index.html*/
 /*La couleur l'arrière plan du site, la couleur du texte  et sa police*/
 body{
-    background-color: #fffaf0;
-    color  : #1f2a1f;
-    font-family : system-ui, -apple-system, "segeo UI", Roboto, Ubuntu, sans-serif;
+    background-color: #fffaf0;/*La couleur l'arrière*/
+    color  : #1f2a1f;/*la couleur du texte*/
+    font-family : system-ui, -apple-system, "segeo UI", Roboto, Ubuntu, sans-serif; /*La police*/
 }
 /*Center le texte de l'entete*/
 header{
-    text-align : center;
+    text-align : center;/*Center le texte de l'entete*/
 }
-/*La couleur et la taille de h1*/
+
 h1{
-    color : #2e7d32;
-    font-size : 2.5rem;
+    color : #2e7d32;/*La couleur du texte*/ 
+    font-size : 2.5rem;/*la taille de h1*/
 }
 /*La couleur et la police de h2*/
 h2{
-    color : #6d4c41;
-    font-family : Georgia, "Times New Roman",serif;
+    color : #6d4c41;/*La couleur du texte*/
+    font-family : Georgia, "Times New Roman",serif;/*la police de h2*/
 }
 /*La couleur et la graisse du lien*/
 a{
-    color : #1b5e20;
-    font-weight : bold;
+    color : #1b5e20;/*La couleur du texte*/
+    font-weight : bold;/*la graisse du lien*/
 }
 /*Centrer et la taille de pied de page*/
 footer{
-    text-align : center;
-    font-size : 0.9rem;
+    text-align : center;/*Centrer*/
+    font-size : 0.9rem;/*la taille de pied de page*/
 }
